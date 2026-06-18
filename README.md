@@ -1,28 +1,41 @@
-Jarvis AI Assistant:
-A Python-based AI Voice Assistant inspired by Iron Man's JARVIS.
+# 🤖 Jarvis AI
 
-## Features
+A Python-based voice assistant inspired by JARVIS from Iron Man.
 
-- Wake Word Detection
-- Speech Recognition (Whisper)
-- Text-to-Speech Responses
-- Google/Web Search
-- Desktop Automation
-- Open Applications with Voice Commands
-- Local AI Integration (Ollama + Gemma)
-- Sleep Mode
-- Active Listening Mode
+## 🚀 Features
 
----
+* 🎙️ Wake Word Detection
+* 🗣️ Speech-to-Text (Whisper)
+* 🔊 Text-to-Speech
+* 💻 Desktop Automation
+* 🌐 Web Search
+* 🤖 Local AI Integration (Ollama + Gemma)
+* 😴 Sleep Mode
 
- ## Tech Stack
+## 🛠️ Tech Stack
 
-- Python
-- OpenAI Whisper
-- Ollama
-- Gemma
-- Pyttsx3
-- SoundDevice
-- SpeechRecognition
+Python • Whisper • Ollama • Gemma • Pyttsx3 • SoundDevice
 
----
+## ⚙️ Run Locally
+
+```bash
+git clone https://github.com/Wishwam/Jarvis-AI.git
+cd Jarvis-AI
+pip install -r requirements.txt
+python jarvis.py
+```
+
+## 🎯 Example Commands
+
+* Open Chrome
+* Open Notepad
+* Search Python Tutorials
+* Sleep Jarvis
+
+## 🔮 Upcoming
+
+* Smart Memory
+* WhatsApp Automation
+* AI Vision
+* GUI Dashboard
+
